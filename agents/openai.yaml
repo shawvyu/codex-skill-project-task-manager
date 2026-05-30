@@ -1,0 +1,4 @@
+display_name: Project Task Manager
+short_description: Portable TODO tracking for any project, with configurable paths and task styles.
+default_prompt: Initialize or show the current project task list.
+

@@ -1,0 +1,41 @@
+{
+  "name": "codex-skill-project-task-manager",
+  "version": "0.1.0",
+  "description": "Portable Codex skill for project task tracking with configurable TODO indexes and detail files.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Project Task Manager contributors",
+  "homepage": "https://www.npmjs.com/package/codex-skill-project-task-manager",
+  "repository": {
+    "type": "git",
+    "url": "https://www.npmjs.com/package/codex-skill-project-task-manager"
+  },
+  "keywords": [
+    "codex",
+    "codex-skill",
+    "task-manager",
+    "todo",
+    "project-management"
+  ],
+  "bin": {
+    "codex-skill-project-task-manager": "scripts/list_tasks.mjs",
+    "project-task-manager-init": "scripts/init_project_tasks.mjs",
+    "project-task-manager-list": "scripts/list_tasks.mjs",
+    "project-task-manager-validate": "scripts/validate_project_tasks.mjs",
+    "project-task-manager-smoke": "scripts/smoke_test.mjs"
+  },
+  "files": [
+    "SKILL.md",
+    "agents/",
+    "references/",
+    "scripts/"
+  ],
+  "scripts": {
+    "validate": "node scripts/smoke_test.mjs",
+    "validate:project": "node scripts/validate_project_tasks.mjs",
+    "pack:dry-run": "npm pack --dry-run"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
