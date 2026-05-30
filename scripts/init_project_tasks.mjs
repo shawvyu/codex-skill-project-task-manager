@@ -31,8 +31,8 @@ const taskIdStyle = args.get('task-id-style') || 'date-slug';
 const managedBy = args.get('managed-by') || 'project-task-manager';
 const marker = args.get('marker') || 'project-task-manager/v1';
 const projectName = args.get('project-name') || 'Project Task Manager';
-const projectUrl = args.get('project-url') || 'https://www.npmjs.com/package/codex-skill-project-task-manager';
-const publisher = args.get('publisher') || 'Project Task Manager contributors';
+const projectUrl = args.get('project-url') || 'https://github.com/shawvyu/codex-skill-project-task-manager';
+const publisher = args.get('publisher') || 'shawvyu';
 const license = args.get('license') || 'MIT';
 const copyrightText = args.get('copyright') || `Copyright (c) ${publisher}.`;
 

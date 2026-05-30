@@ -21,8 +21,8 @@ const run = (script, args = []) => {
 try {
   run('init_project_tasks.mjs', [
     '--project-name=Smoke Test',
-    '--project-url=https://example.com/project-task-manager-smoke',
-    '--publisher=Project Task Manager contributors',
+    '--project-url=https://github.com/shawvyu/codex-skill-project-task-manager',
+    '--publisher=shawvyu',
     '--priority=true',
     '--owners=true',
     '--dates=true',

@@ -44,10 +44,10 @@ Useful script options:
 - `--managed-by=project-task-manager`
 - `--marker=project-task-manager/v1`
 - `--project-name="Project Task Manager"`
-- `--project-url=https://example.com/project-task-manager`
-- `--publisher="Your Name or Organization"`
+- `--project-url=https://github.com/shawvyu/codex-skill-project-task-manager`
+- `--publisher=shawvyu`
 - `--license=MIT`
-- `--copyright="Copyright (c) Your Name or Organization."`
+- `--copyright="Copyright (c) shawvyu."`
 
 ## Common Workflows
 

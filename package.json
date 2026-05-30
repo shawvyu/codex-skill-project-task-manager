@@ -4,11 +4,11 @@
   "description": "Portable Codex skill for project task tracking with configurable TODO indexes and detail files.",
   "type": "module",
   "license": "MIT",
-  "author": "Project Task Manager contributors",
-  "homepage": "https://www.npmjs.com/package/codex-skill-project-task-manager",
+  "author": "shawvyu",
+  "homepage": "https://github.com/shawvyu/codex-skill-project-task-manager",
   "repository": {
     "type": "git",
-    "url": "https://www.npmjs.com/package/codex-skill-project-task-manager"
+    "url": "git+https://github.com/shawvyu/codex-skill-project-task-manager.git"
   },
   "keywords": [
     "codex",

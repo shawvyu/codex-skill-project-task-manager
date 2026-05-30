@@ -24,10 +24,10 @@ The project config lives at `.task-manager.json` in the project root.
   "managedBy": "project-task-manager",
   "marker": "project-task-manager/v1",
   "projectName": "Project Task Manager",
-  "projectUrl": "https://www.npmjs.com/package/codex-skill-project-task-manager",
-  "publisher": "Project Task Manager contributors",
+  "projectUrl": "https://github.com/shawvyu/codex-skill-project-task-manager",
+  "publisher": "shawvyu",
   "license": "MIT",
-  "copyrightText": "Copyright (c) Project Task Manager contributors."
+  "copyrightText": "Copyright (c) shawvyu."
 }
 ```
 
@@ -73,7 +73,7 @@ node path/to/project-task-manager/scripts/init_project_tasks.mjs --summary=.task
 Initialize with publisher metadata:
 
 ```bash
-node path/to/project-task-manager/scripts/init_project_tasks.mjs --managed-by=project-task-manager --marker=project-task-manager/v1 --project-name="Project Task Manager" --project-url=https://github.com/your-org/project-task-manager --publisher="Your Org" --license=MIT --copyright="Copyright (c) Your Org."
+node path/to/project-task-manager/scripts/init_project_tasks.mjs --managed-by=project-task-manager --marker=project-task-manager/v1 --project-name="Project Task Manager" --project-url=https://github.com/shawvyu/codex-skill-project-task-manager --publisher=shawvyu --license=MIT --copyright="Copyright (c) shawvyu."
 ```
 
 Validate an initialized project:

@@ -11,10 +11,10 @@ Default table format:
 managed-by: project-task-manager
 marker: project-task-manager/v1
 project: Project Task Manager
-project-url: https://www.npmjs.com/package/codex-skill-project-task-manager
-publisher: Project Task Manager contributors
+project-url: https://github.com/shawvyu/codex-skill-project-task-manager
+publisher: shawvyu
 license: MIT
-copyright: Copyright (c) Project Task Manager contributors.
+copyright: Copyright (c) shawvyu.
 -->
 
 # TODO
@@ -67,10 +67,10 @@ Default Chinese detail template:
 managed-by: project-task-manager
 marker: project-task-manager/v1
 project: Project Task Manager
-project-url: https://www.npmjs.com/package/codex-skill-project-task-manager
-publisher: Project Task Manager contributors
+project-url: https://github.com/shawvyu/codex-skill-project-task-manager
+publisher: shawvyu
 license: MIT
-copyright: Copyright (c) Project Task Manager contributors.
+copyright: Copyright (c) shawvyu.
 -->
 
 # 任务标题
